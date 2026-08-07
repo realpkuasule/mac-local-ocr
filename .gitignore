@@ -1,0 +1,7 @@
+# 构建产物(npm 发布时由 prepublishOnly 现场构建)
+bin/
+
+# 常规忽略
+node_modules/
+*.log
+.DS_Store

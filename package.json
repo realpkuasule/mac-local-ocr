@@ -1,0 +1,37 @@
+{
+  "name": "mac-local-ocr",
+  "version": "1.0.0",
+  "description": "macOS 本地 OCR CLI + Claude Code 技能(Apple Vision,零依赖,图片不出本机)",
+  "license": "MIT",
+  "author": "Liu Zhichao",
+  "os": [
+    "darwin"
+  ],
+  "bin": {
+    "ocr": "bin/ocr"
+  },
+  "files": [
+    "bin/ocr",
+    "src/ocr.swift",
+    "SKILL.md",
+    "scripts/install-skill.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "prepublishOnly": "bash scripts/validate.sh",
+    "postinstall": "node scripts/install-skill.mjs"
+  },
+  "keywords": [
+    "ocr",
+    "vision",
+    "macos",
+    "screenshot",
+    "claude-code",
+    "skill"
+  ],
+  "engines": {
+    "node": ">=16"
+  }
+}
